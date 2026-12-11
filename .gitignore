@@ -1,0 +1,43 @@
+node_modules/
+.env
+.env.production
+.env.local
+*.log
+.DS_Store
+dist/
+build/
+coverage/
+
+# Backend
+backend/logs/
+backend/*.log
+backend/backend-log.txt
+
+# Admin Dashboard
+admin-dashboard/dist/
+admin-dashboard/admin-log.txt
+
+# Local diagnostics
+bundle_err.txt
+expo-error.txt
+expo-log.txt
+expo-output.txt
+p_bundle_err.txt
+
+# Mobile Apps
+.expo/
+android/
+ios/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+mobile-app/expo-log.txt
+partner-app/expo-log.txt
+
+# IDE
+.vscode/
+.idea/

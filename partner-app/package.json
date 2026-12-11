@@ -1,0 +1,59 @@
+{
+  "name": "ride-booking-partner",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "description": "Ride booking driver/partner mobile app",
+  "scripts": {
+    "start": "expo start",
+    "dev": "expo start --clear",
+    "android": "expo run:android",
+    "ios": "expo run:ios"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-navigation/bottom-tabs": "^7.22.1",
+    "@react-navigation/native": "^7.5.3",
+    "@react-navigation/native-stack": "^7.21.2",
+    "axios": "^1.7.2",
+    "@expo/metro-runtime": "~58.0.19",
+    "babel-preset-expo": "~58.0.0",
+    "expo": "^58.0.0",
+    "expo-asset": "~58.0.21",
+    "expo-constants": "~58.0.16",
+    "expo-file-system": "~58.0.17",
+    "expo-font": "~58.0.12",
+    "expo-image-picker": "~58.0.0",
+    "expo-location": "~58.0.24",
+    "expo-notifications": "~58.1.11",
+    "expo-status-bar": "~58.0.6",
+    "expo-task-manager": "~58.0.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-gesture-handler": "~3.3.0",
+    "react-native-maps": "1.29.11",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.31.0",
+    "react-native-svg": "15.16.0",
+    "react-native-web": "^0.21.2",
+    "socket.io-client": "^4.7.5",
+    "typescript": "~6.0.3"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.24.5",
+    "@types/react": "~19.3.0"
+  },
+  "overrides": {
+    "ws": "^8.23.2",
+    "@expo/fingerprint": {
+      "minimatch": "^11.0.12"
+    },
+    "react-native-svg": {
+      "css-select": "^7.0.0"
+    }
+  },
+  "engines": {
+    "npm": ">=8"
+  }
+}

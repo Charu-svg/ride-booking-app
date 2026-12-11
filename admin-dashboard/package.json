@@ -1,0 +1,40 @@
+{
+  "name": "ride-booking-admin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ride booking admin dashboard",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@headlessui/react": "^1.7.19",
+    "@heroicons/react": "^2.1.3",
+    "axios": "^1.7.2",
+    "chart.js": "^4.4.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.7",
+    "recharts": "^3.10.1",
+    "socket.io-client": "^4.7.5"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.27",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^6.3.1",
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.4",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.2"
+  },
+  "overrides": {
+    "ws": "^8.23.2"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
